@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DIDAO 地道 — Speak Chinese like a native</title>
+<meta name="description" content="Textbooks teach you 你好吗. Natives say 最近咋样. Learn how Chinese people really talk — everyday expressions with pinyin, real native audio and a 60-second challenge.">
+<meta name="theme-color" content="#d9412b">
+<meta property="og:title" content="DIDAO 地道 — Speak Chinese like a native">
+<meta property="og:description" content="Textbooks teach 你好吗. Natives say 最近咋样. Learn real everyday spoken Chinese with native audio.">
+<meta property="og:image" content="img/favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a href="#/" class="logo" aria-label="DIDAO 地道">
+      <img class="logo-mark" src="img/logo-mark.png" alt="DIDAO">
+      <span class="logo-word">
+        <span class="logo-en">DIDAO</span>
+        <span class="logo-sub zh">地道</span>
+      </span>
+    </a>
+    <form id="topSearch" class="top-search" data-search>
+      <input name="q" placeholder="Search: I'm so tired · 累 · lei si le" autocomplete="off" aria-label="Search expressions">
+    </form>
+    <nav class="nav">
+      <a href="#/" data-nav="home">Explore</a>
+      <a href="#/challenge" data-nav="challenge">⚡ Challenge</a>
+      <a href="#/leaderboard" data-nav="leaderboard">🏆 Ranking</a>
+      <a href="#/saved" data-nav="saved">★ Saved</a>
+      <a href="#/review" data-nav="review" class="nav-admin zh">审核台</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<footer class="foot wrap">
+  <div><b>DIDAO 地道</b> · Speak Chinese like a native · Real native speaker audio</div>
+  <div class="zh local-only">本地创作模式：可在右上角「审核台」审核内容与录配音；发布到线上后会自动隐藏此提示与审核台入口。</div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data-1.js"></script>
+<script src="js/data-2.js"></script>
+<script src="js/audio-manifest.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

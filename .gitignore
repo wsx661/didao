@@ -1,0 +1,24 @@
+# Local raw recordings & generated single-file bundle (keep repo small & clean)
+audio/raw_phone/
+dist/
+
+# Local Windows studio helpers & personal recording notes
+recording_script_100.md
+server.ps1
+build-offline.ps1
+*.bat
+
+# Superseded initial auto-sliced wavs that already have newer re-recorded .webm clips
+audio/5-nat-0.wav
+audio/18-nat-0.wav
+audio/33-nat-0.wav
+audio/35-nat-0.wav
+audio/40-nat-0.wav
+audio/54-nat-0.wav
+audio/77-nat-0.wav
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

@@ -1,0 +1,17 @@
+{
+  "name": "DIDAO 地道 — Real Spoken Chinese",
+  "short_name": "DIDAO",
+  "description": "Textbooks teach you 你好吗. Natives say 最近咋样. Learn how Chinese people really talk — with real native speaker audio and a 60-second challenge.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f2ec",
+  "theme_color": "#d9412b",
+  "icons": [
+    {
+      "src": "img/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
