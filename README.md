@@ -8,6 +8,10 @@
 
 *Learn how Chinese people actually talk — with real native-speaker voice recordings, translationese pitfalls, and a 60-second challenge.*
 
+<br />
+
+[![🚀 Try Live Demo](https://img.shields.io/badge/🚀_Try_Live_Demo-wsx661.github.io%2Fdidao-d9412b?style=for-the-badge)](https://wsx661.github.io/didao/)
+
 ![Expressions](https://img.shields.io/badge/Expressions-100_Curated-d9412b?style=flat-square)
 ![Native Audio](https://img.shields.io/badge/Native_Audio-357_Real_Clips-188647?style=flat-square)
 ![Design](https://img.shields.io/badge/UI-Liquid_Glass-161618?style=flat-square)
@@ -16,7 +20,9 @@
 
 <br />
 
-<img src="img/preview-home.png" alt="DIDAO Home Page" width="100%" />
+<a href="https://wsx661.github.io/didao/">
+  <img src="img/preview-home.png" alt="DIDAO Home Page — Click to open Live Demo" width="100%" />
+</a>
 
 </div>
 
